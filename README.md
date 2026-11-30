@@ -4,6 +4,10 @@
 
 **数据不上云、密码不明文、双端能同步。**
 
+![密码列表](docs/screenshots/main.png)
+
+<sub>↑ 密码列表。截图里是演示数据。</sub>
+
 ---
 
 ## 它是什么
@@ -17,6 +21,51 @@ PassNote 存在你设备上的**一个加密文件**里。主密码不进任何�
 - **双端** —— 安卓和 Windows，同一个加密格式
 - **同步** —— WebDAV，带冲突检测和版本历史
 - **生物识别** —— Windows Hello / 安卓指纹，解锁不用敲密码
+
+---
+
+## 界面
+
+<table>
+<tr>
+<td width="50%">
+
+**密码库**<br>
+置顶、搜索、一键复制、冲突副本标记
+
+![密码库](docs/screenshots/vault.png)
+
+</td>
+<td width="50%">
+
+**OTP**<br>
+TOTP 实时刷新，支持扫码导入
+
+![OTP](docs/screenshots/otp.png)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**同步**<br>
+填自己的 WebDAV，带证书指纹锁定
+
+![同步设置](docs/screenshots/sync.png)
+
+</td>
+<td width="50%">
+
+**设置**<br>
+生物识别、自动锁定、导入导出
+
+![设置](docs/screenshots/settings.png)
+
+</td>
+</tr>
+</table>
+
+<sub>截图里是演示数据，不是真实密码。</sub>
 
 ---
 
