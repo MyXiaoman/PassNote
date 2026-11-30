@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: 🔒 安全漏洞（私密报告）
-    url: https://github.com/USERNAME/PassNote/security/advisories/new
+    url: https://github.com/MyXiaoman/PassNote/security/advisories/new
     about: 发现安全漏洞请走这条通道，不要开公开 issue
   - name: 📖 先看文档
-    url: https://github.com/USERNAME/PassNote#readme
+    url: https://github.com/MyXiaoman/PassNote#readme
     about: README 里写了怎么用、怎么同步、已知限制
   - name: 💬 讨论区
-    url: https://github.com/USERNAME/PassNote/discussions
+    url: https://github.com/MyXiaoman/PassNote/discussions
     about: 「这样设计合理吗」「大家怎么用」这类话题
