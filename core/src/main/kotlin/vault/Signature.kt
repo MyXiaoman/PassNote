@@ -84,11 +84,12 @@ object Signature {
     /**
      * 项目地址。
      *
-     * 目前还没 push，指向 GitHub 首页——
-     * **不能写一个 404 的地址**，那比不写还糟。
-     * 等真正推上去，把这里改成仓库地址即可（界面会用同一个常量）。
+     * 指向仓库而不是 GitHub 首页——用户在「关于」里点这个链接，
+     * 想看的是这个项目，不是 GitHub 的大门。
+     *
+     * 双端共用这一个常量，改一次两边都生效。
      */
-    const val URL_GITHUB = "https://github.com"
+    const val URL_GITHUB = "https://github.com/MyXiaoman/PassNote"
 
     /**
      * 作者的主页（B 站）。
