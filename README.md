@@ -4,9 +4,9 @@
 
 **数据不上云、密码不明文、双端能同步。**
 
-![密码列表](docs/screenshots/main.png)
+![密码库](docs/screenshots/vault.png)
 
-<sub>↑ 密码列表。截图里是演示数据。</sub>
+<sub>截图里是演示数据，不是真实密码。</sub>
 
 ---
 
@@ -30,40 +30,44 @@ PassNote 存在你设备上的**一个加密文件**里。主密码不进任何�
 <tr>
 <td width="50%">
 
-**密码库**<br>
-置顶、搜索、一键复制、冲突副本标记
+**解锁**<br>
+主密码，或者 Windows Hello / 安卓指纹
 
-![密码库](docs/screenshots/vault.png)
+![解锁](docs/screenshots/unlock.png)
 
 </td>
 <td width="50%">
 
-**OTP**<br>
-TOTP 实时刷新，支持扫码导入
+**密码库**<br>
+搜索、一键复制账号或密码、宽屏自动两列
 
-![OTP](docs/screenshots/otp.png)
+![密码库](docs/screenshots/vault.png)
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-**同步**<br>
-填自己的 WebDAV，带证书指纹锁定
+**OTP**<br>
+TOTP 实时刷新，剩余秒数可见，支持扫码导入
 
-![同步设置](docs/screenshots/sync.png)
+![OTP](docs/screenshots/otp.png)
 
 </td>
 <td width="50%">
 
-**设置**<br>
-生物识别、自动锁定、导入导出
+**数据**<br>
+导入导出、库备份、清除所有数据
 
-![设置](docs/screenshots/settings.png)
+![数据](docs/screenshots/data.png)
 
 </td>
 </tr>
 </table>
+
+### 设置
+
+<img src="docs/screenshots/settings.png" width="62%" alt="设置">
 
 <sub>截图里是演示数据，不是真实密码。</sub>
 
@@ -120,6 +124,10 @@ DEK（数据加密密钥）和主密码**解耦**。这样做的好处是：改�
 服务器上保留最近 5 个历史版本，误覆盖能找回来。
 
 **服务器只存密文。** WebDAV 服务商能看到的是一个 178 字节起步的二进制文件。
+
+<img src="docs/screenshots/sync-empty.png" width="62%" alt="同步设置">
+
+<sub>同步是可选的。不配置也能完整使用，数据只存在本机。</sub>
 
 ---
 
