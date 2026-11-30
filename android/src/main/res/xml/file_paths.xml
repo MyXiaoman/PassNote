@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FileProvider 的路径授权。
+
+    只开 cache/export/ 一个子目录，不整个 cache 也不给 files/——
+    范围最小化，免得哪天真出问题波及到库文件。
+
+    cache 目录的好处：系统空间不足时会自动清，用户忘了删也不会永久留着。
+-->
+<paths>
+    <cache-path
+        name="export"
+        path="export/" />
+</paths>
